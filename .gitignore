@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+.vs/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Uncompressed language models. The app loads the gzipped copies in
+# public/tessdata and ScribeEngine/tessdata, so these are not needed.
+/*.traineddata
